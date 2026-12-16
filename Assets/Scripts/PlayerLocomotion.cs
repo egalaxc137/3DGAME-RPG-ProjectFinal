@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 
 [RequireComponent(typeof(CharacterController))]
@@ -20,9 +21,16 @@ public class PlayerLocomotion : MonoBehaviour
     private CharacterController _controller;
     private PlayerInputReader _input;
     private Transform _cameraTransform;
+
     private float _currentSpeed;
     private float _verticalVelocity;
     private float _rotationVelocity;
+
+    public float CurrentSpeed => _currentSpeed;
+    public bool IsGrounded => _controller.isGrounded;
+    public float VerticalVelocity => _verticalVelocity;
+
+    public event Action OnJumped;
 
     private void Awake()
     {
@@ -90,6 +98,7 @@ public class PlayerLocomotion : MonoBehaviour
         if (_controller.isGrounded && _input.JumpPressed)
         {
             _verticalVelocity = Mathf.Sqrt(jumpHeight * -2f * gravity);
+            OnJumped?.Invoke();
         }
     }
 }
