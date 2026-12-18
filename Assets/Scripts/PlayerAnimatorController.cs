@@ -5,6 +5,7 @@ public class PlayerAnimatorController : MonoBehaviour
 {
     [Header("References")]
     [SerializeField] private PlayerLocomotion locomotion;
+    [SerializeField] private FootstepAudio footstepAudio;
 
     [Header("Tuning")]
     [SerializeField] private float speedDampTime = 0.1f;
@@ -54,9 +55,11 @@ public class PlayerAnimatorController : MonoBehaviour
         {
             return;
         }
+        footstepAudio.PlayRandomFootstep();
     }
 
     private void OnLand(AnimationEvent animationEvent)
     {
+        footstepAudio.PlayLanding();
     }
 }
