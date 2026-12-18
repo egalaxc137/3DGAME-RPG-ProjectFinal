@@ -9,8 +9,9 @@ public class PlayerInputReader : MonoBehaviour
     public float ZoomInput { get; private set; }
     public bool SprintHeld { get; private set; }
     public bool JumpPressed { get; private set; }
+    public bool AttackPressed { get; private set; }
 
-    private GameInput _gameInput; 
+    private GameInput _gameInput;
 
     private void Awake()
     {
@@ -34,5 +35,6 @@ public class PlayerInputReader : MonoBehaviour
         ZoomInput = _gameInput.Player.Zoom.ReadValue<float>();
         SprintHeld = _gameInput.Player.Sprint.IsPressed();
         JumpPressed = _gameInput.Player.Jump.WasPressedThisFrame();
+        AttackPressed = _gameInput.Player.Attack.WasPressedThisFrame();
     }
 }
