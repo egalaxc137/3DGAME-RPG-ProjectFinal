@@ -1,5 +1,36 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!1 &902880703764550063
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2440435495233139045}
+  m_Layer: 0
+  m_Name: HitOrigin
+  m_TagString: Untagged
+  m_Icon: {fileID: 2488908585195742037, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2440435495233139045
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 902880703764550063}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.3, y: 1, z: 1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5132097743225848616}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5744765927934158321
 GameObject:
   m_ObjectHideFlags: 0
@@ -493,6 +524,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cb841b2bcf7b4eb45acc73ef0126c052, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7505091161289733236}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: cb841b2bcf7b4eb45acc73ef0126c052, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2440435495233139045}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cb841b2bcf7b4eb45acc73ef0126c052, type: 3}
       insertIndex: -1
@@ -515,6 +549,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cb841b2bcf7b4eb45acc73ef0126c052, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3526730621119593637}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cb841b2bcf7b4eb45acc73ef0126c052, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -2528882637324634996}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: cb841b2bcf7b4eb45acc73ef0126c052, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4823662823237759109}
   m_SourcePrefab: {fileID: 100100000, guid: cb841b2bcf7b4eb45acc73ef0126c052, type: 3}
 --- !u!4 &5132097743225848616 stripped
 Transform:
@@ -726,3 +766,37 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHealth: 100
   hitEffectPrefab: {fileID: 0}
+--- !u!114 &-2528882637324634996
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5508763366086138258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bbd98ed1cbfecf148a89463f05c47269, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerCombat
+  input: {fileID: 427412596754398400}
+  weaponDealer: {fileID: 4823662823237759109}
+  maxCombo: 3
+  comboResetTime: 1.5
+  baseDamage: 10
+--- !u!114 &4823662823237759109
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5508763366086138258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eaad6937b24bc4c43b72496d1a448dcd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamageDealer
+  hitOrigin: {fileID: 2440435495233139045}
+  hitRadius: 0.7
+  targetLayers:
+    serializedVersion: 2
+    m_Bits: 128
