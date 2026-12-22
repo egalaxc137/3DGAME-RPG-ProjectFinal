@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8892579186ce68f4f9ea536974a47d0e, type: 3}
+  m_Name: Item_Meat
+  m_EditorClassIdentifier: Assembly-CSharp::ItemData
+  itemId: meat
+  displayName: Meat
+  description: Healing 60 HP
+  icon: {fileID: 21300000, guid: 4a39cb4b272639541b7bd5ac0649acf7, type: 3}
+  iconTint: {r: 1, g: 1, b: 1, a: 1}
+  itemType: 1
+  maxStackSize: 20
+  buyPrice: 40
+  sellPrice: 15
+  worldPrefab: {fileID: 5418962331328684051, guid: 8a9fd6b4a0a32154987069e9785757e2, type: 3}

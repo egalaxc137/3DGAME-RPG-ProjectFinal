@@ -715,6 +715,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c68a4c45a498981419471792d6b20c70, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6412027239890512900}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c68a4c45a498981419471792d6b20c70, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8538681279065237353}
   m_SourcePrefab: {fileID: 100100000, guid: c68a4c45a498981419471792d6b20c70, type: 3}
 --- !u!1 &1618894660998546413 stripped
 GameObject:
@@ -955,6 +958,24 @@ MonoBehaviour:
   targetLayers:
     serializedVersion: 2
     m_Bits: 128
+--- !u!114 &8538681279065237353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618894660998546413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06abd71e8750b95449dca2a495fbb7af, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerInteractor
+  input: {fileID: 7918618973355325413}
+  promptUI: {fileID: 0}
+  interactRadius: 2
+  interactableLayers:
+    serializedVersion: 2
+    m_Bits: 256
 --- !u!4 &2106744205864343895 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c68a4c45a498981419471792d6b20c70, type: 3}
