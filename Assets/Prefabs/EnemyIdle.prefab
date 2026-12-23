@@ -452,6 +452,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6255083510730381680}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6626954003494176365}
   m_SourcePrefab: {fileID: 100100000, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
 --- !u!4 &2433184610582799270 stripped
 Transform:
@@ -578,3 +581,18 @@ MonoBehaviour:
   fallbackPickupPrefab: {fileID: 6684010248855940044, guid: 171e7a7071a58cd47be60100f6239b75, type: 3}
   spawnHeight: 0
   scatterRadius: 0.75
+  playerCurrency: {fileID: 0}
+--- !u!114 &6626954003494176365
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3066872385816525084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ec12c5276c1a3e24087bf1c4ee85cc20, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ExpReward
+  expAmount: 25
+  playerLevelSystem: {fileID: 0}

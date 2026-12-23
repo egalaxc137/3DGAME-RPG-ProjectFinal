@@ -13,6 +13,11 @@ public class CharacterStats : MonoBehaviour
     [SerializeField] private int attackPerLevel = 2;
     [SerializeField] private int defensePerLevel = 1;
 
+    [Header("Gain Per Character Level")]
+    [SerializeField] private int healthPerCharacterLevel = 10;
+    [SerializeField] private int attackPerCharacterLevel = 1;
+    [SerializeField] private LevelSystem levelSystem;
+
     [Header("Upgrade Cost")]
     [SerializeField] private int baseCost = 60;
     [SerializeField] private float costMultiplier = 1.5f;
@@ -29,7 +34,10 @@ public class CharacterStats : MonoBehaviour
 
     public event Action OnStatsChanged;
 
-    public int MaxHealth => baseMaxHealth + HealthLevel * healthPerLevel;
+    public int MaxHealth => baseMaxHealth
+        + HealthLevel * healthPerLevel
+        + (levelSystem.Level - 1) * healthPerCharacterLevel;
+
     public int TotalDefense => baseDefense + DefenseLevel * defensePerLevel;
 
     public int TotalAttack
@@ -45,8 +53,26 @@ public class CharacterStats : MonoBehaviour
                     + weaponUpgrades.GetBonus(weapon);
             }
 
-            return baseAttack + AttackLevel * attackPerLevel + weaponPower;
+            return baseAttack
+                + AttackLevel * attackPerLevel
+                + (levelSystem.Level - 1) * attackPerCharacterLevel
+                + weaponPower;
         }
+    }
+
+    private void OnEnable()
+    {
+        levelSystem.OnLevelUp += HandleLevelUp;
+    }
+
+    private void OnDisable()
+    {
+        levelSystem.OnLevelUp -= HandleLevelUp;
+    }
+
+    private void HandleLevelUp(int newLevel)
+    {
+        OnStatsChanged?.Invoke();
     }
 
     public int GetUpgradeCost(int currentLevel)
