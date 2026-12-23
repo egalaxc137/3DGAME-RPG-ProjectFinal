@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b2ef2ebb51577a43974266ccfafe8e4, type: 3}
+  m_Name: Loot_Enemy_2
+  m_EditorClassIdentifier: Assembly-CSharp::LootTable
+  entries:
+  - item: {fileID: 11400000, guid: 6c40fdcda1d9d7847b57eed3548ec04f, type: 2}
+    minAmount: 2
+    maxAmount: 4
+    weight: 60
+  - item: {fileID: 11400000, guid: 9320234dce24528438bcb1990cf32281, type: 2}
+    minAmount: 1
+    maxAmount: 1
+    weight: 30
+  - item: {fileID: 11400000, guid: 96417538d7986f143bdb1bdcaccc4bb6, type: 2}
+    minAmount: 1
+    maxAmount: 2
+    weight: 10
+  dropChance: 0.9

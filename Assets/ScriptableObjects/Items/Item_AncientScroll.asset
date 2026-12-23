@@ -23,4 +23,4 @@ MonoBehaviour:
   maxStackSize: 30
   buyPrice: 0
   sellPrice: 35
-  worldPrefab: {fileID: 8947802683706946532, guid: 3d766a36ac41c434481dab88c6aa4a0c, type: 3}
+  worldPrefab: {fileID: 3005762895237449129, guid: 3d766a36ac41c434481dab88c6aa4a0c, type: 3}

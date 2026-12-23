@@ -449,6 +449,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 4786508367953983466}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6255083510730381680}
   m_SourcePrefab: {fileID: 100100000, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
 --- !u!4 &2433184610582799270 stripped
 Transform:
@@ -559,3 +562,19 @@ MonoBehaviour:
   - {fileID: 0}
   - {fileID: 0}
   - {fileID: 0}
+--- !u!114 &6255083510730381680
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3066872385816525084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 74abcf42d97930646bc50a517db6ff15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LootDropper
+  lootTable: {fileID: 11400000, guid: 6f8fa98ff22b41842bf1f860b5c0b67d, type: 2}
+  fallbackPickupPrefab: {fileID: 6684010248855940044, guid: 171e7a7071a58cd47be60100f6239b75, type: 3}
+  spawnHeight: 0
+  scatterRadius: 0.75

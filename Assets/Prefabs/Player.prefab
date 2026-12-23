@@ -31,6 +31,37 @@ Transform:
   m_Children: []
   m_Father: {fileID: 2106744205864343895}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1507479656736989978
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3137132327964410635}
+  m_Layer: 6
+  m_Name: WeaponSocket
+  m_TagString: Untagged
+  m_Icon: {fileID: 3306451490063965843, guid: 0000000000000000d000000000000000, type: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3137132327964410635
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1507479656736989978}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0, y: 0.1, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 217225041601790324}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &7856934580246382500
 GameObject:
   m_ObjectHideFlags: 0
@@ -687,6 +718,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: c68a4c45a498981419471792d6b20c70, type: 3}
       insertIndex: 1
       addedObject: {fileID: 4033213878057662385}
+    - targetCorrespondingSourceObject: {fileID: 1852576806548013000, guid: c68a4c45a498981419471792d6b20c70, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3137132327964410635}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c68a4c45a498981419471792d6b20c70, type: 3}
       insertIndex: -1
@@ -718,7 +752,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c68a4c45a498981419471792d6b20c70, type: 3}
       insertIndex: -1
       addedObject: {fileID: 8538681279065237353}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c68a4c45a498981419471792d6b20c70, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 500382107432905440}
   m_SourcePrefab: {fileID: 100100000, guid: c68a4c45a498981419471792d6b20c70, type: 3}
+--- !u!4 &217225041601790324 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1852576806548013000, guid: c68a4c45a498981419471792d6b20c70, type: 3}
+  m_PrefabInstance: {fileID: 1924745458779258556}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1618894660998546413 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c68a4c45a498981419471792d6b20c70, type: 3}
@@ -923,7 +965,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHealth: 100
-  hitEffectPrefab: {fileID: 0}
+  hitEffectPrefab: {fileID: 3153472991145048103, guid: 3407e378c048bb5438424b28c7740b48, type: 3}
 --- !u!114 &5690875806646816110
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -938,9 +980,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCombat
   input: {fileID: 7918618973355325413}
   weaponDealer: {fileID: 6412027239890512900}
+  equipment: {fileID: 500382107432905440}
   maxCombo: 3
   comboResetTime: 1.5
-  baseDamage: 10
 --- !u!114 &6412027239890512900
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -976,6 +1018,20 @@ MonoBehaviour:
   interactableLayers:
     serializedVersion: 2
     m_Bits: 256
+--- !u!114 &500382107432905440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618894660998546413}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e274c7fd9cacc0746b586b1088534a51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EquipmentManager
+  weaponSocket: {fileID: 3137132327964410635}
+  baseAttackPower: 5
 --- !u!4 &2106744205864343895 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: c68a4c45a498981419471792d6b20c70, type: 3}

@@ -26,4 +26,4 @@ MonoBehaviour:
   worldPrefab: {fileID: 0}
   attackPower: 5
   hitRadius: 0.6
-  equipPrefab: {fileID: 0}
+  equipPrefab: {fileID: 8380558348783616123, guid: 5573d2f9b069d6a49b1688876a5858e8, type: 3}

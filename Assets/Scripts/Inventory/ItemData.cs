@@ -27,5 +27,5 @@ public class ItemData : ScriptableObject
     [Min(0)] public int sellPrice = 5;
 
     [Header("World")]
-    public GameObject worldPrefab;
+    public ItemPickup worldPrefab;
 }
