@@ -19,6 +19,6 @@ MonoBehaviour:
   iconTint: {r: 1, g: 1, b: 1, a: 1}
   itemType: 1
   maxStackSize: 20
-  buyPrice: 40
+  buyPrice: 45
   sellPrice: 15
-  worldPrefab: {fileID: 5418962331328684051, guid: 8a9fd6b4a0a32154987069e9785757e2, type: 3}
+  worldPrefab: {fileID: 2210814178688472670, guid: 8a9fd6b4a0a32154987069e9785757e2, type: 3}

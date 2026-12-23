@@ -4,14 +4,8 @@ using UnityEngine;
 public class EquipmentManager : MonoBehaviour
 {
     [SerializeField] private Transform weaponSocket;
-    [SerializeField] private int baseAttackPower = 5;
-
     public WeaponData EquippedWeapon { get; private set; }
-    public int TotalAttackPower =>
-        baseAttackPower + (EquippedWeapon == null ? 0 : EquippedWeapon.attackPower);
-
     public event Action<WeaponData> OnWeaponChanged;
-
     private GameObject _weaponInstance;
 
     public void Equip(WeaponData weapon)

@@ -6,7 +6,7 @@ public class PlayerCombat : MonoBehaviour
     [Header("References")]
     [SerializeField] private PlayerInputReader input;
     [SerializeField] private DamageDealer weaponDealer;
-    [SerializeField] private EquipmentManager equipment;
+    [SerializeField] private CharacterStats stats;
 
     [Header("Combo")]
     [SerializeField] private int maxCombo = 3;
@@ -49,7 +49,7 @@ public class PlayerCombat : MonoBehaviour
 
     private void OnAttackWindowOpen()
     {
-        weaponDealer.BeginSwing(equipment.TotalAttackPower);
+        weaponDealer.BeginSwing(stats.TotalAttack);
     }
 
     private void OnAttackWindowClose()
