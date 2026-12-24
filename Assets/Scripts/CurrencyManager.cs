@@ -46,4 +46,9 @@ public class CurrencyManager : MonoBehaviour
         OnGoldChanged?.Invoke(Gold);
         return true;
     }
+    public void SetGold(int amount)
+    {
+        Gold = Mathf.Max(0, amount);
+        OnGoldChanged?.Invoke(Gold);
+    }
 }

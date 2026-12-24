@@ -66,4 +66,9 @@ public class Health : MonoBehaviour, IDamageable
 
         OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
     }
+    public void SetCurrentHealth(int value)
+    {
+        CurrentHealth = Mathf.Clamp(value, 0, maxHealth);
+        OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
+    }
 }

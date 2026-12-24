@@ -109,6 +109,13 @@ public class CharacterStats : MonoBehaviour
         OnStatsChanged?.Invoke();
         return true;
     }
+    public void SetUpgradeLevels(int health, int attack, int defense)
+    {
+        HealthLevel = Mathf.Clamp(health, 0, maxStatLevel);
+        AttackLevel = Mathf.Clamp(attack, 0, maxStatLevel);
+        DefenseLevel = Mathf.Clamp(defense, 0, maxStatLevel);
+        OnStatsChanged?.Invoke();
+    }
 
     public static int CalculateDamage(int attack, int defense)
     {

@@ -119,4 +119,13 @@ public class InventorySystem : MonoBehaviour
 
         return false;
     }
+    public void ClearAll()
+    {
+        foreach (InventorySlot slot in _slots)
+        {
+            slot.Clear();
+        }
+
+        OnInventoryChanged?.Invoke();
+    }
 }

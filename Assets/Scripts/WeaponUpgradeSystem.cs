@@ -57,4 +57,22 @@ public class WeaponUpgradeSystem : MonoBehaviour
         OnUpgradeChanged?.Invoke();
         return true;
     }
+public IReadOnlyDictionary<string, int> GetAllLevels()
+    {
+        return _levels;
+    }
+
+    public void SetLevel(string itemId, int level)
+    {
+        if (string.IsNullOrEmpty(itemId)) return;
+
+        _levels[itemId] = Mathf.Clamp(level, 0, maxLevel);
+        OnUpgradeChanged?.Invoke();
+    }
+
+    public void ClearAllLevels()
+    {
+        _levels.Clear();
+        OnUpgradeChanged?.Invoke();
+    }
 }
