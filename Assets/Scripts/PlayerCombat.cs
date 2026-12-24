@@ -12,6 +12,10 @@ public class PlayerCombat : MonoBehaviour
     [SerializeField] private int maxCombo = 3;
     [SerializeField] private float comboResetTime = 1.5f;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip[] swingClips;
+
     private static readonly int AttackHash = Animator.StringToHash("Attack");
     private static readonly int ComboIndexHash = Animator.StringToHash("ComboIndex");
 
@@ -45,6 +49,22 @@ public class PlayerCombat : MonoBehaviour
         _animator.SetTrigger(AttackHash);
         _lastAttackTime = Time.time;
         _isAttacking = true;
+
+        PlayRandomClip(swingClips);
+    }
+
+    private void PlayRandomClip(AudioClip[] clips)
+    {
+        if (audioSource == null || clips == null || clips.Length == 0)
+        {
+            return;
+        }
+
+        AudioClip clip = clips[Random.Range(0, clips.Length)];
+        if (clip != null)
+        {
+            audioSource.PlayOneShot(clip);
+        }
     }
 
     private void OnAttackWindowOpen()

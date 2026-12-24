@@ -115,10 +115,18 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: -6848432765129371429, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5a8afbb2a77ec6142944b6ea6e6a2f02, type: 2}
     - target: {fileID: -6621945745981909287, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: -6591715773897778413, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c5c1da9d39a1a51438c242c79c5fa6ec, type: 2}
     - target: {fileID: -6370085079684087283, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -131,6 +139,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: -6137477722640163131, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5a8afbb2a77ec6142944b6ea6e6a2f02, type: 2}
     - target: {fileID: -6056541330796499132, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -143,6 +155,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: -5473647897578279723, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c5c1da9d39a1a51438c242c79c5fa6ec, type: 2}
     - target: {fileID: -5195048882033904264, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -251,6 +267,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: -176330451285856252, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c5c1da9d39a1a51438c242c79c5fa6ec, type: 2}
     - target: {fileID: -76546954072915012, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -259,6 +279,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 140408582004878643, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c5c1da9d39a1a51438c242c79c5fa6ec, type: 2}
     - target: {fileID: 411306749714627689, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -299,6 +323,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 1516443517549159076, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c5c1da9d39a1a51438c242c79c5fa6ec, type: 2}
     - target: {fileID: 1711505207429034123, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -371,6 +399,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 5714907322478516277, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 5a8afbb2a77ec6142944b6ea6e6a2f02, type: 2}
     - target: {fileID: 5866666021909216657, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Controller
       value: 
@@ -411,6 +443,10 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 7
       objectReference: {fileID: 0}
+    - target: {fileID: 8714769937440009638, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: c5c1da9d39a1a51438c242c79c5fa6ec, type: 2}
     - target: {fileID: 8817898888258712963, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       propertyPath: m_Layer
       value: 7
@@ -455,6 +491,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6626954003494176365}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: -6328277338613957378}
   m_SourcePrefab: {fileID: 100100000, guid: 7f5789f0099fadf4f8587d092b747ef5, type: 3}
 --- !u!4 &2433184610582799270 stripped
 Transform:
@@ -499,7 +538,7 @@ NavMeshAgent:
   m_Enabled: 1
   m_AgentTypeID: 0
   m_Radius: 0.4
-  m_Speed: 3.5
+  m_Speed: 3
   m_Acceleration: 12
   avoidancePriority: 50
   m_AngularSpeed: 500
@@ -525,6 +564,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Health
   maxHealth: 40
   hitEffectPrefab: {fileID: 2060900179291159282, guid: ca6705a3f9070d14d819d179493bcfa0, type: 3}
+  stats: {fileID: 0}
+  audioSource: {fileID: 0}
+  hitClips:
+  - {fileID: 8300000, guid: f5da9c4ef8404594f9505a2d09c3e326, type: 3}
+  deathClips:
+  - {fileID: 8300000, guid: 894f317c7b08dcc458b4af4ce17573a1, type: 3}
+  - {fileID: 8300000, guid: 0a8a315fcc2cb5d4eab755360805efe1, type: 3}
 --- !u!114 &4250400668820160463
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -596,3 +642,100 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ExpReward
   expAmount: 25
   playerLevelSystem: {fileID: 0}
+--- !u!82 &-6328277338613957378
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3066872385816525084}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 5962303526930773518, guid: 67185329f56c3aa419d2f3e8c7997f93, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 0.3
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4

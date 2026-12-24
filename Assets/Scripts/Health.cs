@@ -7,6 +7,11 @@ public class Health : MonoBehaviour, IDamageable
     [SerializeField] private GameObject hitEffectPrefab;
     [SerializeField] private CharacterStats stats;
 
+    [Header("Audio")]
+    [SerializeField] private AudioSource audioSource;
+    [SerializeField] private AudioClip[] hitClips;
+    [SerializeField] private AudioClip[] deathClips;
+
     public int MaxHealth => maxHealth;
     public int CurrentHealth { get; private set; }
     public bool IsDead => CurrentHealth <= 0;
@@ -42,7 +47,25 @@ public class Health : MonoBehaviour, IDamageable
 
         if (IsDead)
         {
+            PlayRandomClip(deathClips);
             OnDeath?.Invoke();
+            return;
+        }
+
+        PlayRandomClip(hitClips);
+    }
+
+    private void PlayRandomClip(AudioClip[] clips)
+    {
+        if (audioSource == null || clips == null || clips.Length == 0)
+        {
+            return;
+        }
+
+        AudioClip clip = clips[UnityEngine.Random.Range(0, clips.Length)];
+        if (clip != null)
+        {
+            audioSource.PlayOneShot(clip);
         }
     }
 
