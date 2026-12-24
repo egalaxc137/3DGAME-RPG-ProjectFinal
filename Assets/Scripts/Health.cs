@@ -5,6 +5,8 @@ public class Health : MonoBehaviour, IDamageable
 {
     [SerializeField] private int maxHealth = 100;
     [SerializeField] private GameObject hitEffectPrefab;
+    [SerializeField] private CharacterStats stats;
+
     public int MaxHealth => maxHealth;
     public int CurrentHealth { get; private set; }
     public bool IsDead => CurrentHealth <= 0;
@@ -12,6 +14,7 @@ public class Health : MonoBehaviour, IDamageable
     public event Action<int, int> OnHealthChanged;
     public event Action<Vector3> OnDamaged;
     public event Action OnDeath;
+
     private void Awake()
     {
         CurrentHealth = maxHealth;
@@ -24,7 +27,11 @@ public class Health : MonoBehaviour, IDamageable
             return;
         }
 
-        CurrentHealth = Mathf.Clamp(CurrentHealth - amount, 0, maxHealth);
+        int finalDamage = stats != null
+            ? CharacterStats.CalculateDamage(amount, stats.TotalDefense)
+            : amount;
+
+        CurrentHealth = Mathf.Clamp(CurrentHealth - finalDamage, 0, maxHealth);
         OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
         OnDamaged?.Invoke(hitPoint);
 
@@ -66,6 +73,7 @@ public class Health : MonoBehaviour, IDamageable
 
         OnHealthChanged?.Invoke(CurrentHealth, maxHealth);
     }
+
     public void SetCurrentHealth(int value)
     {
         CurrentHealth = Mathf.Clamp(value, 0, maxHealth);

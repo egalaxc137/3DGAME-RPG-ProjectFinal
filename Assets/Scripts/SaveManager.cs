@@ -119,9 +119,9 @@ public class SaveManager : MonoBehaviour
 
     private void Apply(SaveData data)
     {
+        levelSystem.SetProgress(data.characterLevel, data.currentExp);
         stats.SetUpgradeLevels(data.healthUpgradeLevel,
             data.attackUpgradeLevel, data.defenseUpgradeLevel);
-        levelSystem.SetProgress(data.characterLevel, data.currentExp);
 
         weaponUpgrades.ClearAllLevels();
         foreach (SavedUpgrade upgrade in data.weaponUpgrades)
@@ -153,6 +153,7 @@ public class SaveManager : MonoBehaviour
         }
 
         currency.SetGold(data.gold);
+        playerHealth.SetMaxHealth(stats.MaxHealth, false);
         playerHealth.SetCurrentHealth(data.currentHealth);
         MovePlayer(data);
     }

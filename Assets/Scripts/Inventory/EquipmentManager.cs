@@ -4,8 +4,12 @@ using UnityEngine;
 public class EquipmentManager : MonoBehaviour
 {
     [SerializeField] private Transform weaponSocket;
+    [SerializeField] private DamageDealer weaponDealer;
+
     public WeaponData EquippedWeapon { get; private set; }
+
     public event Action<WeaponData> OnWeaponChanged;
+
     private GameObject _weaponInstance;
 
     public void Equip(WeaponData weapon)
@@ -17,6 +21,11 @@ public class EquipmentManager : MonoBehaviour
 
         Unequip();
         EquippedWeapon = weapon;
+
+        if (weaponDealer != null)
+        {
+            weaponDealer.SetHitRadius(weapon.hitRadius);
+        }
 
         if (weapon.equipPrefab != null)
         {
@@ -34,6 +43,11 @@ public class EquipmentManager : MonoBehaviour
         {
             Destroy(_weaponInstance);
             _weaponInstance = null;
+        }
+
+        if (weaponDealer != null)
+        {
+            weaponDealer.ResetHitRadius();
         }
 
         EquippedWeapon = null;

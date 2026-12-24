@@ -10,8 +10,24 @@ public class DamageDealer : MonoBehaviour
 
     private readonly HashSet<Collider> _alreadyHit = new HashSet<Collider>();
     private readonly Collider[] _buffer = new Collider[16];
+    private float _defaultHitRadius;
     private bool _isActive;
     private int _damage;
+
+    private void Awake()
+    {
+        _defaultHitRadius = hitRadius;
+    }
+
+    public void SetHitRadius(float radius)
+    {
+        hitRadius = Mathf.Max(0.05f, radius);
+    }
+
+    public void ResetHitRadius()
+    {
+        hitRadius = _defaultHitRadius;
+    }
 
     public void BeginSwing(int damage)
     {

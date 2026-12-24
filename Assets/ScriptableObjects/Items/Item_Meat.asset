@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8892579186ce68f4f9ea536974a47d0e, type: 3}
+  m_Script: {fileID: 11500000, guid: a5c96f440046ee5479396fc0519a502e, type: 3}
   m_Name: Item_Meat
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: meat
@@ -22,3 +22,4 @@ MonoBehaviour:
   buyPrice: 45
   sellPrice: 15
   worldPrefab: {fileID: 2210814178688472670, guid: 8a9fd6b4a0a32154987069e9785757e2, type: 3}
+  healAmount: 60

@@ -8,6 +8,7 @@ public class InventoryUI : MonoBehaviour
     [Header("References")]
     [SerializeField] private InventorySystem inventory;
     [SerializeField] private EquipmentManager equipment;
+    [SerializeField] private Health playerHealth;
     [SerializeField] private GameObject panelRoot;
     [SerializeField] private Transform slotContainer;
     [SerializeField] private InventorySlotUI slotPrefab;
@@ -83,9 +84,15 @@ public class InventoryUI : MonoBehaviour
             return;
         }
 
-        if (slot.item.itemType == ItemType.Consumable)
+        if (slot.item is ConsumableData consumable)
         {
-            Debug.Log($"Used {slot.item.displayName}");
+            if (playerHealth.IsDead || playerHealth.CurrentHealth >= playerHealth.MaxHealth)
+            {
+                return;
+            }
+
+            playerHealth.Heal(consumable.healAmount);
+            inventory.RemoveItem(consumable, 1);
         }
     }
 }

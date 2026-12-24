@@ -79,6 +79,6 @@ public class GameManager : MonoBehaviour
     public void ReturnToMainMenu()
     {
         Time.timeScale = 1f;
-        SceneManager.LoadScene("00_MainMenu");
+        SceneManager.LoadScene("MainMenu");
     }
 }

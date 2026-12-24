@@ -25,6 +25,8 @@ public class WeaponUpgradeUI : MonoBehaviour
     public void Close()
     {
         panelRoot.SetActive(false);
+        Cursor.lockState = CursorLockMode.Locked;
+        Cursor.visible = false;
     }
 
     public void OnUpgradeClicked()

@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bde398ee97e88264faf815ae656937fa, type: 3}
   m_Name: Shop_Village
   m_EditorClassIdentifier: Assembly-CSharp::ShopInventory
-  shopName: General Store
+  shopName: Shopkeeper
   entries:
   - item: {fileID: 11400000, guid: 6ce887ef413362f41b4ab27ec5a982e9, type: 2}
     priceOverride: 15

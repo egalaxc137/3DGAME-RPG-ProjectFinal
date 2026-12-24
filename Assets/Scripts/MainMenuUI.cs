@@ -6,7 +6,7 @@ using UnityEngine.UI;
 public class MainMenuUI : MonoBehaviour
 {
     [SerializeField] private Button continueButton;
-    [SerializeField] private string gameSceneName = "01_Playground";
+    [SerializeField] private string gameSceneName = "Level01";
     [SerializeField] private string saveFileName = "savegame.json";
 
     private string FilePath =>

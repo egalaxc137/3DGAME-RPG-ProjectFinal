@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8892579186ce68f4f9ea536974a47d0e, type: 3}
+  m_Script: {fileID: 11500000, guid: a5c96f440046ee5479396fc0519a502e, type: 3}
   m_Name: Item_HealthPotion
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: potion_health
@@ -22,3 +22,4 @@ MonoBehaviour:
   buyPrice: 80
   sellPrice: 10
   worldPrefab: {fileID: 1712648439074052365, guid: 7e32724f6737596418d82e1d63c349cd, type: 3}
+  healAmount: 120

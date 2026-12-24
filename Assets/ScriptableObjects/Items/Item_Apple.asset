@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 8892579186ce68f4f9ea536974a47d0e, type: 3}
+  m_Script: {fileID: 11500000, guid: a5c96f440046ee5479396fc0519a502e, type: 3}
   m_Name: Item_Apple
   m_EditorClassIdentifier: Assembly-CSharp::ItemData
   itemId: apple
@@ -22,3 +22,4 @@ MonoBehaviour:
   buyPrice: 15
   sellPrice: 5
   worldPrefab: {fileID: 3553312117495098781, guid: 0a4920bb86a9beb498c2ab43d58504a3, type: 3}
+  healAmount: 30
