@@ -19017,7 +19017,7 @@ Transform:
   m_GameObject: {fileID: 499407424}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -61.01, y: 0, z: 47}
+  m_LocalPosition: {x: -62.53, y: 0, z: 51.01}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -57758,7 +57758,7 @@ PrefabInstance:
       objectReference: {fileID: 1545009620}
     - target: {fileID: -131387225534898467, guid: d19dc23b9cf4a014a9f9199ef13d09b3, type: 3}
       propertyPath: baseAttack
-      value: 5
+      value: 500
       objectReference: {fileID: 0}
     - target: {fileID: -131387225534898467, guid: d19dc23b9cf4a014a9f9199ef13d09b3, type: 3}
       propertyPath: levelSystem
@@ -57836,6 +57836,10 @@ PrefabInstance:
       propertyPath: levelSystem
       value: 
       objectReference: {fileID: 1545009624}
+    - target: {fileID: 2242481182769211566, guid: d19dc23b9cf4a014a9f9199ef13d09b3, type: 3}
+      propertyPath: levelUpClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 69ae4b2d74b6f2a4c825e9ea7bdce70a, type: 3}
     - target: {fileID: 2242481182769211566, guid: d19dc23b9cf4a014a9f9199ef13d09b3, type: 3}
       propertyPath: levelUpBanner
       value: 
